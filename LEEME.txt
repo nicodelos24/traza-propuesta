@@ -1,0 +1,77 @@
+TRAZA — PROPUESTA VISUAL PARA APROBAR
+Tarea: t_b4d6ced5 · kanban-global
+
+ABRIR PRIMERO
+  index.html
+
+No es la app en vivo. Es una propuesta local e independiente.
+No modifica datos, cálculos, reglas, permisos ni nombres de la aplicación.
+No se hizo push ni publicación.
+
+CONTENIDO
+  index.html       Comparación, inventario completo, mapa y textos a confirmar.
+  prototipo.html   Maqueta navegable de las dos direcciones.
+  datos.js         Inventario, límites funcionales y propuestas de texto.
+  capturas/        Las combinaciones verificadas de Inicio y Producción.
+  VERIFICACION.md  Evidencia y límites de las pruebas.
+
+DOS DIRECCIONES
+  A · Cristal índigo (recomendada): luz localizada, capas suaves y profundidad.
+  B · Tablero pulso: bloque de color sólido, contraste y producción numerada.
+
+Ambas incluyen Inicio y Producción, a 390 y 320 px, en claro y oscuro.
+Cambian composición y materiales, no solo el color.
+
+CÓMO REVISAR
+  1. Abrí index.html en el navegador.
+  2. En Comparar, elegí pantalla, ancho CSS y tema.
+  3. Tocá Abrir producción. Probá los días, filtros y formularios de ensayo.
+  4. Abrí Menú: están todos los destinos del catálogo de navegación.
+  5. Revisá Pantallas, Navegación y Textos antes de elegir.
+  6. Marcá tus decisiones y descargá traza-decisiones.json si querés compartirlas.
+     La descarga es una revisión de la propuesta; no cambia la aplicación.
+     Las selecciones se reinician al recargar.
+
+ALCANCE DE LOS RECORRIDOS
+  Inicio y Producción son diseños de alta fidelidad.
+  Las demás pantallas son esquemas navegables de acceso, claramente rotulados.
+  Sus botones abren la descripción del acceso conservado o navegan a su destino.
+  No son formularios finales ni reemplazan las pantallas reales.
+  Las hojas de Producción permiten escribir y revisar un ejemplo. No guardan,
+  no descuentan insumos y no alteran stock ni pedidos.
+  Los datos, productos y nombres de las maquetas son ficticios.
+
+QUÉ SE APRUEBA POR SEPARADO
+  - Dirección A o B.
+  - Jerarquía del Inicio.
+  - Menú único y seis accesos diarios; no es un cambio aplicado al router.
+  - Cada texto actual → propuesto, con su motivo y restricciones.
+  - Los filtros nuevos de la maqueta, antes de una implementación futura.
+
+INVARIANTES PARA IMPLEMENTAR DESPUÉS
+  Stock no se fusiona con Catálogo/Inventario.
+  Planificar no es registrar producción.
+  Contar existencias no es registrar producción ni una venta.
+  Cobrar no es entregar ni contar ventas.
+  El período de resultados no sustituye el horizonte de cuentas por pagar.
+  Mantener cobertura de ventas y avisos de precio supuesto.
+  Los permisos y semáforos salen del dominio actual, no del HTML.
+  El mapa muestra la vista del dueño; no concede permisos a empleados.
+  Mi perfil, Contraseña y Ayuda siguen siendo Próximamente en esta base.
+
+REFERENCIAS
+  TRAZA en vivo: https://traza.nicodelos24.workers.dev
+  Base local: b955f470b39f953b35f934b88cb578d6b2c5580c
+  Ropa V2: https://aplicacion-ropa.appdedicada.workers.dev
+  Xime: captura local capturas-v6/hoy-360-oscuro.png del repositorio Xime-clases.
+  La URL histórica de GitHub Pages de Xime devolvió 404; no se comprobó su
+  versión publicada actual.
+
+APERTURA Y SERVIDOR OPCIONAL
+  Los archivos no necesitan internet ni instalación. Conservá esta carpeta junta.
+  Si tu navegador restringe el archivo local, desde esta carpeta ejecutá:
+    python3 -m http.server --bind 127.0.0.1 8937
+  y abrí http://127.0.0.1:8937/index.html
+  Cerrá ese servidor con Ctrl+C al terminar.
+
+Nada de este documento autoriza integración, renombres o publicación.
